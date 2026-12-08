@@ -125,7 +125,7 @@ body.ca-has-stickybar { padding-bottom:64px; }
             <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding-top:20px; border-top:1px solid rgba(11,18,32,.08);">
               <div><div style="font-size:12px; color:rgba(11,18,32,.5);">승차 정원</div><div style="font-weight:700; margin-top:2px;">2인승</div></div>
               <div><div style="font-size:12px; color:rgba(11,18,32,.5);">적재 중량</div><div style="font-weight:700; margin-top:2px;">700kg</div></div>
-              <div><div style="font-size:12px; color:rgba(11,18,32,.5);">적재함 길이</div><div style="font-weight:700; margin-top:2px;">2,270mm</div></div>
+              <div><div style="font-size:12px; color:rgba(11,18,32,.5);">적재함 길이</div><div style="font-weight:700; margin-top:2px;">2,260mm</div></div>
             </div>
             <div class="ca-hero-cta" style="margin-top:22px;">
               <a href="/purchase#consult" class="ca-btn ca-btn--primary ca-btn--sm">견적 상담</a>
@@ -164,7 +164,7 @@ body.ca-has-stickybar { padding-bottom:64px; }
             <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding-top:20px; border-top:1px solid rgba(11,18,32,.08);">
               <div><div style="font-size:12px; color:rgba(11,18,32,.5);">승차 정원</div><div style="font-weight:700; margin-top:2px;">5인승</div></div>
               <div><div style="font-size:12px; color:rgba(11,18,32,.5);">적재 중량</div><div style="font-weight:700; margin-top:2px;">500kg</div></div>
-              <div><div style="font-size:12px; color:rgba(11,18,32,.5);">적재함 길이</div><div style="font-weight:700; margin-top:2px;">1,375mm</div></div>
+              <div><div style="font-size:12px; color:rgba(11,18,32,.5);">적재함 길이</div><div style="font-weight:700; margin-top:2px;">1,380mm</div></div>
             </div>
             <div class="ca-hero-cta" style="margin-top:22px;">
               <a href="/purchase#consult" class="ca-btn ca-btn--primary ca-btn--sm">견적 상담</a>
@@ -216,9 +216,9 @@ body.ca-has-stickybar { padding-bottom:64px; }
             <tr><th scope="row" style="padding:16px 20px; text-align:left; font-weight:600; background:rgba(11,18,32,.03); border-top:1px solid rgba(11,18,32,.08);">공급가격 (부가세 별도)<div style="font-size:12px; font-weight:500; color:rgba(11,18,32,.5);">STANDARD / BLACK EDITION</div></th><td style="padding:16px 20px; text-align:center; color:rgba(11,18,32,.65); border-top:1px solid rgba(11,18,32,.08);">22,545,454원 / 23,000,000원</td><td style="padding:16px 20px; text-align:center; color:rgba(11,18,32,.65); border-top:1px solid rgba(11,18,32,.08);">23,454,545원 / 23,909,091원</td></tr>
             <tr><th scope="row" style="padding:16px 20px; text-align:left; font-weight:600; background:rgba(11,18,32,.03); border-top:1px solid rgba(11,18,32,.08);">승차 정원</th><td style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">2인승</td><td style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">5인승 (1열 2인 + 2열 3인)</td></tr>
             <tr><th scope="row" style="padding:16px 20px; text-align:left; font-weight:600; background:rgba(11,18,32,.03); border-top:1px solid rgba(11,18,32,.08);">적재 중량</th><td style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">700kg</td><td style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">500kg</td></tr>
-            <tr><th scope="row" style="padding:16px 20px; text-align:left; font-weight:600; background:rgba(11,18,32,.03); border-top:1px solid rgba(11,18,32,.08);">공차 중량</th><td style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">1,510kg</td><td style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">1,610kg</td></tr>
+            <tr><th scope="row" style="padding:16px 20px; text-align:left; font-weight:600; background:rgba(11,18,32,.03); border-top:1px solid rgba(11,18,32,.08);">공차 중량</th><td style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">1,400kg</td><td style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">1,400kg</td></tr>
             <tr><th scope="row" style="padding:16px 20px; text-align:left; font-weight:600; background:rgba(11,18,32,.03); border-top:1px solid rgba(11,18,32,.08);">전장 × 전폭 × 전고</th><td colspan="2" style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">4,400 × 1,745 × 1,940 mm</td></tr>
-            <tr><th scope="row" style="padding:16px 20px; text-align:left; font-weight:600; background:rgba(11,18,32,.03); border-top:1px solid rgba(11,18,32,.08);">적재함 크기 (길이 × 폭 × 높이)</th><td style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">2,270 × 1,450 × 1,280 mm</td><td style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">1,375 × 1,450 × 1,280 mm</td></tr>
+            <tr><th scope="row" style="padding:16px 20px; text-align:left; font-weight:600; background:rgba(11,18,32,.03); border-top:1px solid rgba(11,18,32,.08);">적재함 크기 (길이 × 폭 × 높이)</th><td style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">2,260 × 1,450 × 1,280 mm</td><td style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">1,380 × 1,450 × 1,280 mm</td></tr>
             <tr><th scope="row" style="padding:16px 20px; text-align:left; font-weight:600; background:rgba(11,18,32,.03); border-top:1px solid rgba(11,18,32,.08);">축거</th><td colspan="2" style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">2,850 mm</td></tr>
             <tr><th scope="row" style="padding:16px 20px; text-align:left; font-weight:600; background:rgba(11,18,32,.03); border-top:1px solid rgba(11,18,32,.08);">모터 최고 출력 / 토크</th><td colspan="2" style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">60 kW / 200 N·m</td></tr>
             <tr><th scope="row" style="padding:16px 20px; text-align:left; font-weight:600; background:rgba(11,18,32,.03); border-top:1px solid rgba(11,18,32,.08);">배터리 (종류 / 용량)</th><td colspan="2" style="padding:16px 20px; text-align:center; border-top:1px solid rgba(11,18,32,.08);">CATL LFP / 41.86 kWh</td></tr>
@@ -319,7 +319,7 @@ body.ca-has-stickybar { padding-bottom:64px; }
             <div><strong style="color:var(--ca-black);">승차정원</strong><br>5인승 (1열 2인 + 2열 3인)</div>
             <div><strong style="color:var(--ca-black);">시트</strong><br>2열 시트 (고정식, 90° 폴딩 기능) · 2열 3점식 시트벨트 · 2열 시트벨트 리마인더 · 유아용 고정시트 (ISOFIX) · 분리형 헤드레스트</div>
             <div><strong style="color:var(--ca-black);">내장</strong><br>2열 프라이버시 글라스 (매뉴얼 윈도우) · 5VAN 전용 격벽 (글라스 타입, 보호봉) · 5VAN 전용 스테인리스 적재함 (고정 고리 4EA) · 2열 어시스트 그립</div>
-            <div><strong style="color:var(--ca-black);">차이점</strong><br>2열 좌석 추가로 적재함 길이 2,270 → 1,375mm, 적재중량 700 → 500kg</div>
+            <div><strong style="color:var(--ca-black);">차이점</strong><br>2열 좌석 추가로 적재함 길이 2,260 → 1,380mm, 적재중량 700 → 500kg</div>
           </div>
         </div>
         <div class="ca-card" style="background:#0e0f12; color:#fff; padding:26px 28px; border:1px solid rgba(255,255,255,.08);">
