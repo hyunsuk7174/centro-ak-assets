@@ -280,7 +280,7 @@ body.ca-has-stickybar { padding-bottom:64px; }
       </table>
       </div>
       <div class="ca-mt-lg">
-        <a href="https://www.genspark.ai/api/files/s/vQwii2TE" target="_blank" rel="noopener" class="ca-link-arrow"><i class="fa-solid fa-file-arrow-down"></i>&nbsp;전체 제원 카탈로그 다운로드</a>
+        <a href="https://hyunsuk7174.github.io/centro-ak-assets/2026-ecv1-catalog.pdf" target="_blank" rel="noopener" class="ca-link-arrow"><i class="fa-solid fa-file-arrow-down"></i>&nbsp;전체 제원 카탈로그 다운로드</a>
       </div>
     </div>
   </section>

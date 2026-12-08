@@ -636,7 +636,7 @@ body.ca-has-stickybar { padding-bottom:64px; }
           <h2 class="ca-h2" id="catalog-heading">E-CV1 전체 제원과 옵션을 확인하세요</h2>
           <p class="ca-lead ca-mt-md">카탈로그에는 상세 제원, 트림별 구성, 보증 정책이 담겨 있습니다.</p>
           <div class="ca-mt-lg ca-flex-center" style="gap:14px;">
-            <a href="https://www.genspark.ai/api/files/s/vQwii2TE" target="_blank" rel="noopener" class="ca-btn ca-btn--primary"><i class="fa-solid fa-file-arrow-down"></i>카탈로그 다운로드</a>
+            <a href="https://hyunsuk7174.github.io/centro-ak-assets/2026-ecv1-catalog.pdf" target="_blank" rel="noopener" class="ca-btn ca-btn--primary"><i class="fa-solid fa-file-arrow-down"></i>카탈로그 다운로드</a>
             <a href="/purchase#consult" class="ca-btn ca-btn--ghost">견적 상담 신청</a>
           </div>
         </div>
